@@ -6,6 +6,7 @@ import json
 import math
 from pathlib import Path
 import re
+import sys
 
 from attributes import extract_attributes
 from data.make_label_sheet import read_rows
@@ -166,6 +167,7 @@ def main():
                         help="Restrict candidates before indexing; does not read annotation labels.")
     parser.add_argument("--json", action="store_true", help="Print parsed conditions, results and evidence as JSON.")
     args = parser.parse_args()
+    sys.stdout.reconfigure(errors="replace")  # titles may contain characters the console encoding lacks
     try:
         if args.limit < 1 or not args.query.strip():
             raise ValueError("Enter a nonempty query and a positive limit.")

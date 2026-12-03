@@ -252,11 +252,87 @@ affected pair.
 - **Procedure**: all tuning (μ, Rocchio settings, the swapped-axes rule, the query and
   status fixes) used the development split. The evaluation split was run once after that.
 
-Results are in the README. In short, the requirement checks raise nDCG@10 from 0.381
-to 0.974 on the evaluation split, no `confirmed` listing breaks a requirement, and the
-choice of text ranker matters little once the checks are applied.
+## 10. Results
 
-## 10. Tests
+Output of `python evaluate.py --split evaluation`, run once after tuning was finished.
+
+### Retrieval (25 evaluation queries, 60 listings; 22 queries scored)
+
+| System | P@5 | nDCG@10 | Viol@5 |
+| --- | --- | --- | --- |
+| BM25 text only (baseline) | 0.227 | 0.381 | 0.673 |
+| Query likelihood text only | 0.164 | 0.318 | 0.764 |
+| Rocchio text only | 0.227 | 0.395 | 0.673 |
+| BM25 + category filter | 0.400 | 0.686 | 0.473 |
+| Query likelihood + category filter | 0.409 | 0.679 | 0.464 |
+| Rocchio + category filter | 0.409 | 0.687 | 0.455 |
+| **BM25 + rules** | **0.655** | **0.974** | **0.082** |
+| Query likelihood + rules | 0.645 | 0.971 | 0.082 |
+| Rocchio + rules | 0.645 | 0.973 | 0.082 |
+
+Q018, Q024 and Q031 had no grade 2 or 3 listing among the 60 candidates and are excluded.
+
+Development split (15 queries), where the parameters were chosen:
+
+| System | P@5 | nDCG@10 | Viol@5 |
+| --- | --- | --- | --- |
+| BM25 text only | 0.267 | 0.430 | 0.733 |
+| Query likelihood text only | 0.227 | 0.342 | 0.773 |
+| Rocchio text only | 0.267 | 0.397 | 0.733 |
+| BM25 + category filter | 0.427 | 0.710 | 0.547 |
+| Query likelihood + category filter | 0.453 | 0.693 | 0.520 |
+| Rocchio + category filter | 0.413 | 0.734 | 0.560 |
+| BM25 + rules | 0.680 | 0.882 | 0.080 |
+| Query likelihood + rules | 0.680 | 0.889 | 0.067 |
+| Rocchio + rules | 0.733 | 0.948 | 0.080 |
+
+Findings:
+
+- The requirement checks matter most. On the evaluation split, nDCG@10 rises from 0.381
+  (BM25) to 0.686 with the category filter and 0.974 with all rules, and the share of
+  rule-breaking listings in the top 5 drops from 67% to 8%.
+- `confirmed` is reliable. On the evaluation split, 67 of the 69 listings returned as
+  `confirmed` have grade 2 or 3. The other 2 depend on facts the annotation left unknown.
+  None break a requirement. Every rule-breaking listing that reaches the top 5 is shown
+  as `needs_review`, because the listing did not state the fact that rules it out
+  (for example, chairs that never say whether they recline).
+- The text ranker matters little once the rules are applied. Rocchio feedback helped on
+  the development split (nDCG@10 0.882 to 0.948 with rules) and slightly in the text-only
+  evaluation run (0.381 to 0.395), but not with rules on the evaluation split
+  (0.973 vs 0.974). Query likelihood was weaker than BM25 in text-only ranking, possibly
+  because product texts are short and repeat keywords. BM25 remains the default.
+- With only 22 scored queries, differences of one or two hundredths are within noise.
+
+### Extraction (60 evaluation listings)
+
+| Field | Labeled | Correct | Wrong | Not extracted | Claims on `?`/blank |
+| --- | --- | --- | --- | --- | --- |
+| price | 60 | 60 | 0 | 0 | 0 |
+| width | 52 | 41 | 0 | 11 | 4 |
+| depth | 50 | 41 | 0 | 9 | 7 |
+| height | 50 | 44 | 0 | 6 | 7 |
+| table_type | 20 | 20 | 0 | 0 | 0 |
+| top_wood | 29 | 26 | 0 | 3 | 2 |
+| top_glass | 29 | 26 | 0 | 3 | 2 |
+| top_engineered | 19 | 16 | 0 | 3 | 2 |
+| frame_wood | 41 | 38 | 0 | 3 | 3 |
+| frame_metal | 41 | 38 | 0 | 3 | 3 |
+| base_metal | 25 | 20 | 0 | 5 | 3 |
+| general_engineered | 44 | 29 | 2 | 13 | 0 |
+| solid_top | 23 | 18 | 0 | 5 | 0 |
+| fabric | 16 | 7 | 0 | 9 | 1 |
+| reclining | 20 | 0 | 0 | 20 | 0 |
+| loveseat | 20 | 2 | 0 | 18 | 0 |
+| office_chair | 20 | 2 | 0 | 18 | 0 |
+| dining_chair | 20 | 2 | 0 | 18 | 0 |
+
+The extractor gave 2 wrong values out of 579 labeled facts. Its errors are almost all
+abstentions. The chair and sofa type flags are only set to "yes" from the title, so
+annotated "no" values stay unknown; this is the largest source of `needs_review` results.
+"Claims on `?`/blank" counts values extracted where the annotator found the listing
+unclear or silent. They are not scored as right or wrong.
+
+## 11. Tests
 
 `python -m unittest discover -s tests` runs 31 tests:
 
@@ -272,7 +348,7 @@ choice of text ranker matters little once the checks are applied.
 - **Labels**: existing annotations are never overwritten; the generated labels cover the 120 benchmark items with the documented splits.
 - **Metrics**: P@5, Viol@5 and nDCG@10 on hand-computed cases.
 
-## 11. Design choices
+## 12. Design choices
 
 - **Rules instead of a learned extractor.** With 60 development listings there is not
   enough data to train an extractor. Rules can be read and debugged, and they come with
@@ -285,7 +361,7 @@ choice of text ranker matters little once the checks are applied.
 - **Standard library only**, so graders and users can run everything with a plain
   Python install.
 
-## 12. Limitations and possible extensions
+## 13. Limitations and possible extensions
 
 - Unlabeled dimension layouts (`48 x 24 x 30`), multi-size listings and size ranges
   are not interpreted.
