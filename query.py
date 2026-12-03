@@ -83,7 +83,7 @@ def parse_query(text):
                  (r"\bmetal\s+(?:base|legs?)\b", "base_metal", True),
                  (r"\bglass(?:\s+top)?\b", "top_glass", True),
                  (r"\b(?:wood|wooden)(?:\s+top)?\b", "top_wood", True),
-                 (r"\bfabric(?:[- ]upholstered)?\b", "fabric", True),
+                 (r"\bfabric(?:[- ]upholstered|\s+upholstery)?\b", "fabric", True),
                  (r"\breclin(?:ing|er)\b", "reclining", True),
                  (r"\blove\s*seats?\b", "loveseat", True),
                  (r"\boffice\s+chairs?\b", "office_chair", True),

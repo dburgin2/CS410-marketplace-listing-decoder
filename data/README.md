@@ -8,14 +8,14 @@ Furniture listings plus the labels we're testing against. Everything joins on `p
 - `build_corpus.py` - rebuilds `furniture.csv` from the original Amazon data, if you ever need to
 - `queries.csv` - 40 test queries ("desk under $150", "sofa at least 50 inches wide")
 - `benchmark_ids.csv` - the 120 listings we label
-- `item_facts.csv` - annotation sheet for those 120 listings; price is copied from the source, while size, materials and type still need manual review and entry
+- `item_facts.csv` - annotation sheet for those 120 listings: price copied from the source; overall size, part materials and type recorded from each listing's text following `LABELING.md`
 - `make_label_sheet.py` - creates `item_facts.csv` only if it does not already exist
-- `make_labels.py` - applies our 0-3 grading rules to the hand-recorded facts
+- `make_labels.py` - applies our 0-3 grading rules to the recorded facts
 - `attribute_labels.csv` - price, width, depth, height and material for the 120 listings
 - `relevance_labels.csv` - all 4,800 query/item pairs scored 0-3 by `make_labels.py`; filter by both query and item split before evaluation
 - `LABELING.md` - annotation instructions, the 0-3 rubric and the development/evaluation split policy
 
-**How the labels are made:** review and fill in `item_facts.csv` from each listing's source text. `make_labels.py` applies the grading rules in `LABELING.md` to those facts to produce both label files. Successful generation does not mean the annotations are complete.
+**How the labels are made:** `item_facts.csv` is filled in from each listing's source text. `make_labels.py` applies the grading rules in `LABELING.md` to those facts to produce both label files. `python evaluate.py` (repository root) scores the search system against them.
 
 **Evaluation split:** develop with 15 development queries and 60 development items (900 pairs). Report final retrieval results on 25 evaluation queries and 60 evaluation items (1,500 pairs). Attribute extraction uses the same 60/60 item split. The generated relevance file's `split` is the query split only; join `benchmark_ids.csv` on `parent_asin` and require the item split to match. See [LABELING.md](LABELING.md) for the full policy.
 

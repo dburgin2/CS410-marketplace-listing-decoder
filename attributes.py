@@ -62,13 +62,25 @@ def extract_attributes(row):
     dimension_text.extend((s, s) for s in snippets
                           if not re.search(r"\b(package|packaging|shipping|seat|arm|interior)\b", s, re.I))
     # shortcut: only explicitly labeled axes; add unlabeled layouts after human review.
+    # Desks, tables, sofas and dressers are wider than deep. Sellers often swap the D and W
+    # labels or call the depth "wide", so a source whose depth or length exceeds its width
+    # is not used for width or depth.
+    swapped = []
     for source, text in dimension_text:
-        if re.search(rf"{NUMBER}\s*[-\u2013]\s*{NUMBER}|-\s*{NUMBER}", text):
+        if re.search(rf"{NUMBER}\s*[-–]\s*{NUMBER}|-\s*{NUMBER}", text):
             continue
-        for m in re.finditer(rf'({NUMBER})\s*({UNIT})\s*(width|wide|depth|deep|height|high|tall|[wdh])\b', text, re.I):
-            measurements[AXES[m[3].lower()]].append((inches(m[1], m[2]), source))
-        for m in re.finditer(rf'\b(width|depth|height)\s*[:=]?\s*({NUMBER})\s*({UNIT})', text, re.I):
-            measurements[AXES[m[1].lower()]].append((inches(m[2], m[3]), source))
+        found = [(AXES[m[3].lower()], inches(m[1], m[2])) for m in re.finditer(
+            rf'({NUMBER})\s*({UNIT})\s*(width|wide|depth|deep|height|high|tall|[wdh])\b', text, re.I)]
+        found += [(AXES[m[1].lower()], inches(m[2], m[3])) for m in re.finditer(
+            rf'\b(width|depth|height)\s*[:=]?\s*({NUMBER})\s*({UNIT})', text, re.I)]
+        axes = dict(found)
+        longest = max([axes.get("depth", 0)] + [inches(m[1], m[2]) for m in re.finditer(
+            rf'({NUMBER})\s*({UNIT})\s*(?:long|length|l)\b', text, re.I)])
+        if row.get("category") in ("desks", "tables", "sofas", "dressers") and longest > axes.get("width", math.inf):
+            swapped.append(source)
+            found = [(axis, value) for axis, value in found if axis == "height"]
+        for axis, value in found:
+            measurements[axis].append((value, source))
     for key, text in details.items():
         for axis in measurements:
             if key in ("item " + axis, "assembled " + axis, "product " + axis, "overall " + axis):
@@ -80,6 +92,9 @@ def extract_attributes(row):
         if values:
             item[axis + "_in"] = str(next(iter(values))) if len(values) == 1 and min(values) > 0 else "?"
             evidence[axis] = " | ".join(dict.fromkeys(source for _, source in candidates))
+    for axis in ("width", "depth") if swapped else ():
+        note = " | ".join(swapped) + " (not used: depth or length is larger than width, so the labels may be swapped)"
+        evidence[axis] = note + (" | " + evidence[axis] if axis in evidence else "")
 
     material_keys = {
         "top_material": ("top material type", "top material"),

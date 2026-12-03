@@ -1,0 +1,601 @@
+parent_asin,category,attribute,value,status,split
+B08CNJFK3D,desks,price,99.99,known,development
+B08CNJFK3D,desks,width_in,55.11,known,development
+B08CNJFK3D,desks,depth_in,23.62,known,development
+B08CNJFK3D,desks,height_in,36,known,development
+B08CNJFK3D,desks,material,"{""top"": ""Wood""}",known,development
+B005EGV4IW,desks,price,355.76,known,development
+B005EGV4IW,desks,width_in,53.12,known,development
+B005EGV4IW,desks,depth_in,23.5,known,development
+B005EGV4IW,desks,height_in,30,known,development
+B005EGV4IW,desks,material,"{""base"": ""Metal""}",known,development
+B096V7YXGN,desks,price,178.99,known,development
+B096V7YXGN,desks,width_in,70.8,known,development
+B096V7YXGN,desks,depth_in,44.8,known,development
+B096V7YXGN,desks,height_in,,ambiguous,development
+B096V7YXGN,desks,material,"{""top"": ""P2 grade MDF"", ""base"": ""Metal""}",known,development
+B0BMKW7DF1,desks,price,129.99,known,development
+B0BMKW7DF1,desks,width_in,47.2,known,development
+B0BMKW7DF1,desks,depth_in,19.6,known,development
+B0BMKW7DF1,desks,height_in,29.6,known,development
+B0BMKW7DF1,desks,material,"{""base"": ""Metal""}",known,development
+B0BWNNJH9L,desks,price,180.71,known,development
+B0BWNNJH9L,desks,width_in,32.83,known,development
+B0BWNNJH9L,desks,depth_in,22.25,known,development
+B0BWNNJH9L,desks,height_in,29.5,known,development
+B0BWNNJH9L,desks,material,"{""top"": ""High-pressure laminate"", ""frame"": ""Powder-coated steel"", ""base"": ""Alloy Steel""}",known,development
+B0BP2K1VMJ,desks,price,129.99,known,development
+B0BP2K1VMJ,desks,width_in,47,known,development
+B0BP2K1VMJ,desks,depth_in,35,known,development
+B0BP2K1VMJ,desks,height_in,29.1,known,development
+B0BP2K1VMJ,desks,material,"{""base"": ""Engineered Wood""}",known,development
+B0BDL26XDR,desks,price,199.99,known,development
+B0BDL26XDR,desks,width_in,51.2,known,development
+B0BDL26XDR,desks,depth_in,51.2,known,development
+B0BDL26XDR,desks,height_in,29.1,known,development
+B0BDL26XDR,desks,material,"{""top"": ""P2 MDF wood board"", ""base"": ""Alloy Steel"", ""general"": ""P2 MDF wood board; powder coated steel""}",known,development
+B0C7VXQVKG,desks,price,317.79,known,development
+B0C7VXQVKG,desks,width_in,59.37,known,development
+B0C7VXQVKG,desks,depth_in,29.29,known,development
+B0C7VXQVKG,desks,height_in,29.35,known,development
+B0C7VXQVKG,desks,material,"{""top"": ""Engineered Wood""}",known,development
+B0B1HKTX1Y,desks,price,439.99,known,development
+B0B1HKTX1Y,desks,width_in,,ambiguous,development
+B0B1HKTX1Y,desks,depth_in,,ambiguous,development
+B0B1HKTX1Y,desks,height_in,29.5,known,development
+B0B1HKTX1Y,desks,material,"{""frame"": ""Metal""}",known,development
+B07J5P5XFW,desks,price,306.59,known,development
+B07J5P5XFW,desks,width_in,48,known,development
+B07J5P5XFW,desks,depth_in,24,known,development
+B07J5P5XFW,desks,height_in,30.25,known,development
+B07J5P5XFW,desks,material,"{""top"": ""Wood"", ""general"": ""Hardwood solids; oak veneers""}",known,development
+B08LBWPST4,desks,price,49.93,known,evaluation
+B08LBWPST4,desks,width_in,31.5,known,evaluation
+B08LBWPST4,desks,depth_in,19.7,known,evaluation
+B08LBWPST4,desks,height_in,29.5,known,evaluation
+B08LBWPST4,desks,material,"{""frame"": ""Metal""}",known,evaluation
+B07NZYP3Q6,desks,price,341.99,known,evaluation
+B07NZYP3Q6,desks,width_in,59.06,known,evaluation
+B07NZYP3Q6,desks,depth_in,23.47,known,evaluation
+B07NZYP3Q6,desks,height_in,29.53,known,evaluation
+B07NZYP3Q6,desks,material,"{""top"": ""Engineered Wood"", ""base"": ""Engineered Wood""}",known,evaluation
+B0BM5LDHH4,desks,price,169.99,known,evaluation
+B0BM5LDHH4,desks,width_in,61.13,known,evaluation
+B0BM5LDHH4,desks,depth_in,43.25,known,evaluation
+B0BM5LDHH4,desks,height_in,30,known,evaluation
+B0BM5LDHH4,desks,material,"{""frame"": ""Powder-coated steel"", ""base"": ""Alloy Steel""}",known,evaluation
+B0BMGLDCRW,desks,price,234.02,known,evaluation
+B0BMGLDCRW,desks,width_in,55.7,known,evaluation
+B0BMGLDCRW,desks,depth_in,19.68,known,evaluation
+B0BMGLDCRW,desks,height_in,30,known,evaluation
+B0BMGLDCRW,desks,material,"{""top"": ""Fluted glass"", ""frame"": ""Powder-coated metal"", ""base"": ""Metal"", ""general"": ""Metal, engineered wood, laminated MDF, glass""}",known,evaluation
+B0BY2SJKJ7,desks,price,52.99,known,evaluation
+B0BY2SJKJ7,desks,width_in,23.62,known,evaluation
+B0BY2SJKJ7,desks,depth_in,15.74,known,evaluation
+B0BY2SJKJ7,desks,height_in,,ambiguous,evaluation
+B0BY2SJKJ7,desks,material,"{""top"": ""MDF"", ""frame"": ""Metal"", ""general"": ""Metal""}",known,evaluation
+B0C38VYBVJ,desks,price,249.98,known,evaluation
+B0C38VYBVJ,desks,width_in,55,known,evaluation
+B0C38VYBVJ,desks,depth_in,39.4,known,evaluation
+B0C38VYBVJ,desks,height_in,29.99,known,evaluation
+B0C38VYBVJ,desks,material,"{""top"": ""Engineered Wood"", ""base"": ""Engineered Wood""}",known,evaluation
+B092NDCWC8,desks,price,59.99,known,evaluation
+B092NDCWC8,desks,width_in,43,known,evaluation
+B092NDCWC8,desks,depth_in,20,known,evaluation
+B092NDCWC8,desks,height_in,30,known,evaluation
+B092NDCWC8,desks,material,"{""top"": ""Engineered wood (MDF)"", ""frame"": ""Steel"", ""base"": ""Alloy Steel"", ""general"": ""MDF; metal""}",known,evaluation
+B07W4SB9LY,desks,price,165.75,known,evaluation
+B07W4SB9LY,desks,width_in,48,known,evaluation
+B07W4SB9LY,desks,depth_in,22,known,evaluation
+B07W4SB9LY,desks,height_in,32.75,known,evaluation
+B07W4SB9LY,desks,material,"{""top"": ""MDF"", ""base"": ""Metal""}",known,evaluation
+B07RFS7483,desks,price,184.01,known,evaluation
+B07RFS7483,desks,width_in,46,known,evaluation
+B07RFS7483,desks,depth_in,23.5,known,evaluation
+B07RFS7483,desks,height_in,42.25,known,evaluation
+B07RFS7483,desks,material,"{""top"": ""Laminated wood"", ""frame"": ""Powder-coated steel"", ""base"": ""Alloy Steel""}",known,evaluation
+B0BS7PRBXW,desks,price,668.99,known,evaluation
+B0BS7PRBXW,desks,width_in,71.1,known,evaluation
+B0BS7PRBXW,desks,depth_in,,ambiguous,evaluation
+B0BS7PRBXW,desks,height_in,,ambiguous,evaluation
+B0BS7PRBXW,desks,material,"{""base"": ""Metal""}",known,evaluation
+B0144CIGTG,tables,price,47.99,known,development
+B0144CIGTG,tables,width_in,17,known,development
+B0144CIGTG,tables,depth_in,16,known,development
+B0144CIGTG,tables,height_in,24,known,development
+B0144CIGTG,tables,material,"{""top"": ""Wood"", ""frame"": ""Wood""}",known,development
+B00BUY33AE,tables,price,298.77,known,development
+B00BUY33AE,tables,width_in,48,known,development
+B00BUY33AE,tables,depth_in,30,known,development
+B00BUY33AE,tables,height_in,19,known,development
+B00BUY33AE,tables,material,"{""top"": ""Glass"", ""frame"": ""Glass, Engineered Wood"", ""general"": ""Glass, Solid Wood, Wood Veneer, MDF""}",known,development
+B07JZF8KQH,tables,price,79.99,known,development
+B07JZF8KQH,tables,width_in,50.25,known,development
+B07JZF8KQH,tables,depth_in,24,known,development
+B07JZF8KQH,tables,height_in,,ambiguous,development
+B07JZF8KQH,tables,material,"{""top"": ""MDF"", ""frame"": ""Powder-coated steel"", ""base"": ""Alloy Steel""}",known,development
+B07G83DKKV,tables,price,149.27,known,development
+B07G83DKKV,tables,width_in,,ambiguous,development
+B07G83DKKV,tables,depth_in,,ambiguous,development
+B07G83DKKV,tables,height_in,,ambiguous,development
+B07G83DKKV,tables,material,"{""top"": ""Laminate"", ""frame"": ""Metal""}",known,development
+B0BGX9MR7C,tables,price,49.0,known,development
+B0BGX9MR7C,tables,width_in,16.73,known,development
+B0BGX9MR7C,tables,depth_in,20.08,known,development
+B0BGX9MR7C,tables,height_in,20.87,known,development
+B0BGX9MR7C,tables,material,"{""top"": ""MDF, veneer"", ""frame"": ""Metal""}",known,development
+B0797Q65SB,tables,price,41.49,known,development
+B0797Q65SB,tables,width_in,12.25,known,development
+B0797Q65SB,tables,depth_in,12.25,known,development
+B0797Q65SB,tables,height_in,18,known,development
+B0797Q65SB,tables,material,"{""top"": ""Iron, metal"", ""frame"": ""Powder-coated iron"", ""general"": ""Iron""}",known,development
+B071FBM2L3,tables,price,92.56,known,development
+B071FBM2L3,tables,width_in,,ambiguous,development
+B071FBM2L3,tables,depth_in,,ambiguous,development
+B071FBM2L3,tables,height_in,,ambiguous,development
+B071FBM2L3,tables,material,"{""top"": ""Glass, metal"", ""frame"": ""Metal""}",known,development
+B00U3NCJVM,tables,price,897.99,known,development
+B00U3NCJVM,tables,width_in,60,known,development
+B00U3NCJVM,tables,depth_in,36,known,development
+B00U3NCJVM,tables,height_in,30,known,development
+B00U3NCJVM,tables,material,"{""frame"": ""Wood"", ""general"": ""Reclaimed wood; iron""}",known,development
+B09JKZG799,tables,price,746.0,known,development
+B09JKZG799,tables,width_in,47.2,known,development
+B09JKZG799,tables,depth_in,27.6,known,development
+B09JKZG799,tables,height_in,19.7,known,development
+B09JKZG799,tables,material,"{""top"": ""Solid mahogany wood"", ""frame"": ""Wood"", ""general"": ""Solid plantation mahogany""}",known,development
+B094JJ5GT6,tables,price,78.99,known,development
+B094JJ5GT6,tables,width_in,,ambiguous,development
+B094JJ5GT6,tables,depth_in,,ambiguous,development
+B094JJ5GT6,tables,height_in,24,known,development
+B094JJ5GT6,tables,material,"{""top"": ""Engineered Wood"", ""frame"": ""Wood""}",known,development
+B073TY2RLW,tables,price,527.94,known,evaluation
+B073TY2RLW,tables,width_in,48,known,evaluation
+B073TY2RLW,tables,depth_in,28,known,evaluation
+B073TY2RLW,tables,height_in,20,known,evaluation
+B073TY2RLW,tables,material,"{""top"": ""Poplar"", ""frame"": ""Wood"", ""general"": ""Poplar wood, melamine""}",known,evaluation
+B098MCGCJH,tables,price,89.0,known,evaluation
+B098MCGCJH,tables,width_in,11.81,known,evaluation
+B098MCGCJH,tables,depth_in,23.62,known,evaluation
+B098MCGCJH,tables,height_in,24.01,known,evaluation
+B098MCGCJH,tables,material,"{""top"": ""P2 MDF"", ""frame"": ""Engineered Wood, Metal"", ""base"": ""Solid pine wood legs"", ""general"": ""E1 MDF, solid wood legs""}",known,evaluation
+B0C6CKZV6D,tables,price,312.97,known,evaluation
+B0C6CKZV6D,tables,width_in,51.2,known,evaluation
+B0C6CKZV6D,tables,depth_in,31.5,known,evaluation
+B0C6CKZV6D,tables,height_in,29.5,known,evaluation
+B0C6CKZV6D,tables,material,"{""top"": ""Tempered glass"", ""base"": ""Stainless steel"", ""general"": ""Stainless steel, tempered glass""}",known,evaluation
+B0BX36XXV2,tables,price,589.99,known,evaluation
+B0BX36XXV2,tables,width_in,62.99,known,evaluation
+B0BX36XXV2,tables,depth_in,35.43,known,evaluation
+B0BX36XXV2,tables,height_in,29.9,known,evaluation
+B0BX36XXV2,tables,material,"{""top"": ""MDF (imitation marble)"", ""frame"": ""Engineered Wood""}",known,evaluation
+B0BMKM5YLC,tables,price,79.73,known,evaluation
+B0BMKM5YLC,tables,width_in,32,known,evaluation
+B0BMKM5YLC,tables,depth_in,32,known,evaluation
+B0BMKM5YLC,tables,height_in,16,known,evaluation
+B0BMKM5YLC,tables,material,"{""top"": ""Solid wood board"", ""frame"": ""Wood""}",known,evaluation
+B0BLV73PG2,tables,price,159.85,known,evaluation
+B0BLV73PG2,tables,width_in,47.3,known,evaluation
+B0BLV73PG2,tables,depth_in,23.6,known,evaluation
+B0BLV73PG2,tables,height_in,18.1,known,evaluation
+B0BLV73PG2,tables,material,"{""top"": ""Tempered glass"", ""frame"": ""Metal""}",known,evaluation
+B082XVTFTB,tables,price,147.47,known,evaluation
+B082XVTFTB,tables,width_in,39.4,known,evaluation
+B082XVTFTB,tables,depth_in,14.2,known,evaluation
+B082XVTFTB,tables,height_in,31.7,known,evaluation
+B082XVTFTB,tables,material,"{""top"": ""Pine Wood"", ""general"": ""Pine wood""}",known,evaluation
+B082XW6KD3,tables,price,249.8,known,evaluation
+B082XW6KD3,tables,width_in,37.4,known,evaluation
+B082XW6KD3,tables,depth_in,37.4,known,evaluation
+B082XW6KD3,tables,height_in,13.8,known,evaluation
+B082XW6KD3,tables,material,"{""top"": ""Manufactured wood"", ""frame"": ""Wood"", ""base"": ""Black iron"", ""general"": ""Manufactured wood and iron""}",known,evaluation
+B0CH7VGZLX,tables,price,92.06,known,evaluation
+B0CH7VGZLX,tables,width_in,18.25,known,evaluation
+B0CH7VGZLX,tables,depth_in,12,known,evaluation
+B0CH7VGZLX,tables,height_in,23.75,known,evaluation
+B0CH7VGZLX,tables,material,"{""base"": ""Wood legs""}",known,evaluation
+B0BW18C1YF,tables,price,389.0,known,evaluation
+B0BW18C1YF,tables,width_in,48,known,evaluation
+B0BW18C1YF,tables,depth_in,17.5,known,evaluation
+B0BW18C1YF,tables,height_in,29.5,known,evaluation
+B0BW18C1YF,tables,material,"{""top"": ""Pine Wood"", ""frame"": ""Wood"", ""general"": ""Solid pine wood""}",known,evaluation
+B01MS2AX8J,chairs,price,531.0,known,development
+B01MS2AX8J,chairs,width_in,21.26,known,development
+B01MS2AX8J,chairs,depth_in,18.82,known,development
+B01MS2AX8J,chairs,height_in,,ambiguous,development
+B01MS2AX8J,chairs,material,"{""frame"": ""Aluminum alloy"", ""upholstery"": ""Leather"", ""general"": ""Aluminum, Alloy Steel, Leather""}",known,development
+B085WPSSF4,chairs,price,474.02,known,development
+B085WPSSF4,chairs,width_in,32,known,development
+B085WPSSF4,chairs,depth_in,31,known,development
+B085WPSSF4,chairs,height_in,31,known,development
+B085WPSSF4,chairs,material,"{""frame"": ""Stainless Steel"", ""base"": ""Stainless steel"", ""upholstery"": ""Velvet"", ""general"": ""Foam, Metal, Fabric""}",known,development
+B08R8Q5ZXZ,chairs,price,149.0,known,development
+B08R8Q5ZXZ,chairs,width_in,,ambiguous,development
+B08R8Q5ZXZ,chairs,depth_in,,ambiguous,development
+B08R8Q5ZXZ,chairs,height_in,34.8,known,development
+B08R8Q5ZXZ,chairs,material,"{""frame"": ""Solid wood"", ""upholstery"": ""Fabric"", ""general"": ""Wood""}",known,development
+B0865YS9CC,chairs,price,62.99,known,development
+B0865YS9CC,chairs,width_in,17.5,known,development
+B0865YS9CC,chairs,depth_in,16.5,known,development
+B0865YS9CC,chairs,height_in,33,known,development
+B0865YS9CC,chairs,material,"{""frame"": ""Plastic"", ""base"": ""Wood legs"", ""general"": ""Wood, Plastic""}",known,development
+B09ZTVS6Y3,chairs,price,159.99,known,development
+B09ZTVS6Y3,chairs,width_in,23.75,known,development
+B09ZTVS6Y3,chairs,depth_in,25.5,known,development
+B09ZTVS6Y3,chairs,height_in,34.25,known,development
+B09ZTVS6Y3,chairs,material,"{""frame"": ""Stainless Steel"", ""base"": ""Chrome metal"", ""upholstery"": ""Velvet"", ""general"": ""Metal""}",known,development
+B075169XL8,chairs,price,179.99,known,development
+B075169XL8,chairs,width_in,23,known,development
+B075169XL8,chairs,depth_in,19,known,development
+B075169XL8,chairs,height_in,41,known,development
+B075169XL8,chairs,material,"{""frame"": ""Alloy Steel"", ""upholstery"": ""Mesh"", ""general"": ""Alloy Steel""}",known,development
+B09DY8PKCK,chairs,price,186.99,known,development
+B09DY8PKCK,chairs,width_in,17.5,known,development
+B09DY8PKCK,chairs,depth_in,23,known,development
+B09DY8PKCK,chairs,height_in,40,known,development
+B09DY8PKCK,chairs,material,"{""frame"": ""Pine Wood"", ""general"": ""Engineered Wood, Wood, Pine""}",known,development
+B00AXAVCXQ,chairs,price,189.99,known,development
+B00AXAVCXQ,chairs,width_in,37,known,development
+B00AXAVCXQ,chairs,depth_in,37,known,development
+B00AXAVCXQ,chairs,height_in,10.5,known,development
+B00AXAVCXQ,chairs,material,"{""upholstery"": ""Organic cotton"", ""general"": ""Cotton""}",known,development
+B09VPV8FP8,chairs,price,339.99,known,development
+B09VPV8FP8,chairs,width_in,34.75,known,development
+B09VPV8FP8,chairs,depth_in,37.75,known,development
+B09VPV8FP8,chairs,height_in,39.5,known,development
+B09VPV8FP8,chairs,material,"{""frame"": ""Wood"", ""upholstery"": ""Microfiber"", ""general"": ""Microfiber""}",known,development
+B0B45TMDD3,chairs,price,86.99,known,development
+B0B45TMDD3,chairs,width_in,15.75,known,development
+B0B45TMDD3,chairs,depth_in,20.47,known,development
+B0B45TMDD3,chairs,height_in,37.8,known,development
+B0B45TMDD3,chairs,material,"{""frame"": ""Powder-coated steel"", ""upholstery"": ""PU leather"", ""general"": ""Leather""}",known,development
+B001PQLXCW,chairs,price,172.09,known,evaluation
+B001PQLXCW,chairs,width_in,17.5,known,evaluation
+B001PQLXCW,chairs,depth_in,19,known,evaluation
+B001PQLXCW,chairs,height_in,31.5,known,evaluation
+B001PQLXCW,chairs,material,"{""frame"": ""Alloy Steel"", ""general"": ""Metal""}",known,evaluation
+B0851GXGBX,chairs,price,162.0,known,evaluation
+B0851GXGBX,chairs,width_in,,ambiguous,evaluation
+B0851GXGBX,chairs,depth_in,,ambiguous,evaluation
+B0851GXGBX,chairs,height_in,37.75,known,evaluation
+B0851GXGBX,chairs,material,"{""frame"": ""Wood"", ""general"": ""Wood""}",known,evaluation
+B09HCZTJ6V,chairs,price,180.0,known,evaluation
+B09HCZTJ6V,chairs,width_in,,ambiguous,evaluation
+B09HCZTJ6V,chairs,depth_in,,ambiguous,evaluation
+B09HCZTJ6V,chairs,height_in,34,known,evaluation
+B09HCZTJ6V,chairs,material,"{""frame"": ""Iron"", ""general"": ""Plastic""}",known,evaluation
+B08GJ6C775,chairs,price,135.35,known,evaluation
+B08GJ6C775,chairs,width_in,22.25,known,evaluation
+B08GJ6C775,chairs,depth_in,22,known,evaluation
+B08GJ6C775,chairs,height_in,27.25,known,evaluation
+B08GJ6C775,chairs,material,"{""frame"": ""Wood"", ""base"": ""Wood legs"", ""general"": ""Wood, polyester, and linen""}",known,evaluation
+B0BRZ5KV3F,chairs,price,177.91,known,evaluation
+B0BRZ5KV3F,chairs,width_in,26.77,known,evaluation
+B0BRZ5KV3F,chairs,depth_in,26.18,known,evaluation
+B0BRZ5KV3F,chairs,height_in,,ambiguous,evaluation
+B0BRZ5KV3F,chairs,material,"{""frame"": ""Nylon"", ""base"": ""Nylon base"", ""upholstery"": ""Mesh"", ""general"": ""Mesh""}",known,evaluation
+B0BQLKT7K7,chairs,price,263.21,known,evaluation
+B0BQLKT7K7,chairs,width_in,,ambiguous,evaluation
+B0BQLKT7K7,chairs,depth_in,,ambiguous,evaluation
+B0BQLKT7K7,chairs,height_in,,ambiguous,evaluation
+B0BQLKT7K7,chairs,material,"{""frame"": ""Solid wood"", ""base"": ""Solid wood legs"", ""upholstery"": ""Polyester"", ""general"": ""Solid wood, fabric, foam, polyester""}",known,evaluation
+B07Y7T7B4Y,chairs,price,109.99,known,evaluation
+B07Y7T7B4Y,chairs,width_in,16,known,evaluation
+B07Y7T7B4Y,chairs,depth_in,21,known,evaluation
+B07Y7T7B4Y,chairs,height_in,32.5,known,evaluation
+B07Y7T7B4Y,chairs,material,"{""frame"": ""Metal"", ""general"": ""Alloy Steel, Plastic, Metal""}",known,evaluation
+B09QSLR86M,chairs,price,88.98,known,evaluation
+B09QSLR86M,chairs,width_in,28,known,evaluation
+B09QSLR86M,chairs,depth_in,,ambiguous,evaluation
+B09QSLR86M,chairs,height_in,37.8,known,evaluation
+B09QSLR86M,chairs,material,"{""frame"": ""Wood"", ""upholstery"": ""Fabric"", ""general"": ""Wood""}",known,evaluation
+B083TG43XF,chairs,price,49.99,known,evaluation
+B083TG43XF,chairs,width_in,20.7,known,evaluation
+B083TG43XF,chairs,depth_in,24,known,evaluation
+B083TG43XF,chairs,height_in,,ambiguous,evaluation
+B083TG43XF,chairs,material,"{""base"": ""Metal base"", ""upholstery"": ""Mesh"", ""general"": ""Metal""}",known,evaluation
+B088K61NGM,chairs,price,142.99,known,evaluation
+B088K61NGM,chairs,width_in,16.1,known,evaluation
+B088K61NGM,chairs,depth_in,,ambiguous,evaluation
+B088K61NGM,chairs,height_in,33.6,known,evaluation
+B088K61NGM,chairs,material,"{""base"": ""Metal legs"", ""upholstery"": ""Velvet"", ""general"": ""Wooden frame, velvet upholstery, metal legs""}",known,evaluation
+B09FG732VH,sofas,price,499.99,known,development
+B09FG732VH,sofas,width_in,59,known,development
+B09FG732VH,sofas,depth_in,29.1,known,development
+B09FG732VH,sofas,height_in,40.1,known,development
+B09FG732VH,sofas,material,"{""upholstery"": ""Leather"", ""general"": ""Leather""}",known,development
+B07D8DD13T,sofas,price,135.99,known,development
+B07D8DD13T,sofas,width_in,37,known,development
+B07D8DD13T,sofas,depth_in,17,known,development
+B07D8DD13T,sofas,height_in,22.5,known,development
+B07D8DD13T,sofas,material,"{""frame"": ""Wood"", ""upholstery"": ""PU leather"", ""general"": ""Wood""}",known,development
+B088NLDCGN,sofas,price,298.0,known,development
+B088NLDCGN,sofas,width_in,57.9,known,development
+B088NLDCGN,sofas,depth_in,31.5,known,development
+B088NLDCGN,sofas,height_in,33.9,known,development
+B088NLDCGN,sofas,material,"{""frame"": ""Wood"", ""base"": ""Wood legs"", ""upholstery"": ""Polyester microfiber"", ""general"": ""Microfiber""}",known,development
+B07G4DCJ96,sofas,price,881.09,known,development
+B07G4DCJ96,sofas,width_in,88.2,known,development
+B07G4DCJ96,sofas,depth_in,34.8,known,development
+B07G4DCJ96,sofas,height_in,32.5,known,development
+B07G4DCJ96,sofas,material,"{""frame"": ""Metal"", ""base"": ""Wood legs"", ""upholstery"": ""Velvet"", ""general"": ""Wood""}",known,development
+B01KUVMTMU,sofas,price,674.99,known,development
+B01KUVMTMU,sofas,width_in,62,known,development
+B01KUVMTMU,sofas,depth_in,37,known,development
+B01KUVMTMU,sofas,height_in,,ambiguous,development
+B01KUVMTMU,sofas,material,"{""upholstery"": ""Chenille fabric"", ""general"": ""Fabric""}",known,development
+B0B2RPM3S3,sofas,price,289.99,known,development
+B0B2RPM3S3,sofas,width_in,65.3,known,development
+B0B2RPM3S3,sofas,depth_in,32.2,known,development
+B0B2RPM3S3,sofas,height_in,30.7,known,development
+B0B2RPM3S3,sofas,material,"{""frame"": ""Wood"", ""base"": ""Metal legs"", ""upholstery"": ""Velvet"", ""general"": ""Foam""}",known,development
+B07FNMT9VR,sofas,price,1009.0,known,development
+B07FNMT9VR,sofas,width_in,85,known,development
+B07FNMT9VR,sofas,depth_in,32.3,known,development
+B07FNMT9VR,sofas,height_in,36.6,known,development
+B07FNMT9VR,sofas,material,"{""base"": ""Wood legs"", ""upholstery"": ""Velvet"", ""general"": ""Wood""}",known,development
+B0BDWXN3SD,sofas,price,319.55,known,development
+B0BDWXN3SD,sofas,width_in,55.9,known,development
+B0BDWXN3SD,sofas,depth_in,30.3,known,development
+B0BDWXN3SD,sofas,height_in,32.3,known,development
+B0BDWXN3SD,sofas,material,"{""frame"": ""Solid hardwood"", ""base"": ""Wood legs"", ""upholstery"": ""Flat woven fabric"", ""general"": ""Wood, Acacia Wood, Metal""}",known,development
+B0BFZXDJ9M,sofas,price,599.0,known,development
+B0BFZXDJ9M,sofas,width_in,83,known,development
+B0BFZXDJ9M,sofas,depth_in,53,known,development
+B0BFZXDJ9M,sofas,height_in,35,known,development
+B0BFZXDJ9M,sofas,material,"{""frame"": ""Engineered Wood"", ""base"": ""Plastic feet"", ""upholstery"": ""Linen blend"", ""general"": ""Engineered Wood, Metal""}",known,development
+B09MM61TJG,sofas,price,455.0,known,development
+B09MM61TJG,sofas,width_in,55.11,known,development
+B09MM61TJG,sofas,depth_in,26.77,known,development
+B09MM61TJG,sofas,height_in,31.88,known,development
+B09MM61TJG,sofas,material,"{""frame"": ""Engineered wood (plywood)"", ""base"": ""Metal legs"", ""upholstery"": ""Velvet"", ""general"": ""Metal""}",known,development
+B0BZVY274M,sofas,price,319.99,known,evaluation
+B0BZVY274M,sofas,width_in,79,known,evaluation
+B0BZVY274M,sofas,depth_in,32,known,evaluation
+B0BZVY274M,sofas,height_in,34,known,evaluation
+B0BZVY274M,sofas,material,"{""frame"": ""Hardwood"", ""base"": ""Birch wood legs"", ""upholstery"": ""Microfiber"", ""general"": ""Microfiber""}",known,evaluation
+B07P163W5R,sofas,price,210.55,known,evaluation
+B07P163W5R,sofas,width_in,78.5,known,evaluation
+B07P163W5R,sofas,depth_in,33.5,known,evaluation
+B07P163W5R,sofas,height_in,32,known,evaluation
+B07P163W5R,sofas,material,"{""frame"": ""Solid + Manufactured Wood"", ""base"": ""Poplar wood legs"", ""upholstery"": ""Linen"", ""general"": ""Fabric""}",known,evaluation
+B08L5W9FVB,sofas,price,778.59,known,evaluation
+B08L5W9FVB,sofas,width_in,93.5,known,evaluation
+B08L5W9FVB,sofas,depth_in,38,known,evaluation
+B08L5W9FVB,sofas,height_in,36.5,known,evaluation
+B08L5W9FVB,sofas,material,"{""upholstery"": ""Textured plush microfiber"", ""general"": ""Engineered Wood, Wood, Foam, Fabric""}",known,evaluation
+B07KXY6XZD,sofas,price,311.98,known,evaluation
+B07KXY6XZD,sofas,width_in,81.63,known,evaluation
+B07KXY6XZD,sofas,depth_in,59.63,known,evaluation
+B07KXY6XZD,sofas,height_in,35.38,known,evaluation
+B07KXY6XZD,sofas,material,"{""frame"": ""Wood"", ""base"": ""Solid wood feet"", ""upholstery"": ""Chenille fabric"", ""general"": ""Textile""}",known,evaluation
+B07KQ5DLFD,sofas,price,126.99,known,evaluation
+B07KQ5DLFD,sofas,width_in,53.94,known,evaluation
+B07KQ5DLFD,sofas,depth_in,27.56,known,evaluation
+B07KQ5DLFD,sofas,height_in,33,known,evaluation
+B07KQ5DLFD,sofas,material,"{""frame"": ""Solid wood"", ""base"": ""Oak legs"", ""upholstery"": ""Fabric"", ""general"": ""Wood, Cotton""}",known,evaluation
+B099WNDBH4,sofas,price,59.99,known,evaluation
+B099WNDBH4,sofas,width_in,23,known,evaluation
+B099WNDBH4,sofas,depth_in,17,known,evaluation
+B099WNDBH4,sofas,height_in,15,known,evaluation
+B099WNDBH4,sofas,material,"{""upholstery"": ""Polyester"", ""general"": ""Polyester""}",known,evaluation
+B08Q32SR3Z,sofas,price,50.99,known,evaluation
+B08Q32SR3Z,sofas,width_in,30,known,evaluation
+B08Q32SR3Z,sofas,depth_in,17,known,evaluation
+B08Q32SR3Z,sofas,height_in,15,known,evaluation
+B08Q32SR3Z,sofas,material,"{""frame"": ""Pine"", ""general"": ""Foam""}",known,evaluation
+B09NBV53J4,sofas,price,97.99,known,evaluation
+B09NBV53J4,sofas,width_in,32.5,known,evaluation
+B09NBV53J4,sofas,depth_in,16.5,known,evaluation
+B09NBV53J4,sofas,height_in,16,known,evaluation
+B09NBV53J4,sofas,material,"{""frame"": ""Solid wood"", ""base"": ""Plastic feet"", ""upholstery"": ""PU leather"", ""general"": ""Plastic, Faux leather""}",known,evaluation
+B09LYRCFHX,sofas,price,258.98,known,evaluation
+B09LYRCFHX,sofas,width_in,75,known,evaluation
+B09LYRCFHX,sofas,depth_in,,ambiguous,evaluation
+B09LYRCFHX,sofas,height_in,,ambiguous,evaluation
+B09LYRCFHX,sofas,material,"{""upholstery"": ""Linen"", ""general"": ""Memory Foam, Linen cover""}",known,evaluation
+B00XQYKANO,sofas,price,599.42,known,evaluation
+B00XQYKANO,sofas,width_in,40,known,evaluation
+B00XQYKANO,sofas,depth_in,40,known,evaluation
+B00XQYKANO,sofas,height_in,29.5,known,evaluation
+B00XQYKANO,sofas,material,"{""frame"": ""Wood"", ""upholstery"": ""Fabric"", ""general"": ""Fabric""}",known,evaluation
+B07NBZ3K38,dressers,price,198.78,known,development
+B07NBZ3K38,dressers,width_in,32,known,development
+B07NBZ3K38,dressers,depth_in,16,known,development
+B07NBZ3K38,dressers,height_in,52,known,development
+B07NBZ3K38,dressers,material,"{""frame"": ""Wood""}",known,development
+B06X6H4Q82,dressers,price,840.99,known,development
+B06X6H4Q82,dressers,width_in,65.5,known,development
+B06X6H4Q82,dressers,depth_in,18,known,development
+B06X6H4Q82,dressers,height_in,45,known,development
+B06X6H4Q82,dressers,material,"{""general"": ""Veneers, wood, engineered wood""}",known,development
+B07XDBTLBZ,dressers,price,254.81,known,development
+B07XDBTLBZ,dressers,width_in,30.24,known,development
+B07XDBTLBZ,dressers,depth_in,16.69,known,development
+B07XDBTLBZ,dressers,height_in,43.82,known,development
+B07XDBTLBZ,dressers,material,"{""general"": ""Engineered wood""}",known,development
+B0BFXH186G,dressers,price,1111.99,known,development
+B0BFXH186G,dressers,width_in,,ambiguous,development
+B0BFXH186G,dressers,depth_in,,ambiguous,development
+B0BFXH186G,dressers,height_in,,ambiguous,development
+B0BFXH186G,dressers,material,"{""base"": ""Metal leg brackets"", ""general"": ""Reclaimed pine wood""}",known,development
+B07SJHGHMQ,dressers,price,1066.99,known,development
+B07SJHGHMQ,dressers,width_in,59.25,known,development
+B07SJHGHMQ,dressers,depth_in,17.75,known,development
+B07SJHGHMQ,dressers,height_in,37.5,known,development
+B07SJHGHMQ,dressers,material,"{""general"": ""Veneer, wood, engineered wood, cast resin""}",known,development
+B0C6JWK8WX,dressers,price,59.99,known,development
+B0C6JWK8WX,dressers,width_in,39.4,known,development
+B0C6JWK8WX,dressers,depth_in,11.4,known,development
+B0C6JWK8WX,dressers,height_in,21.6,known,development
+B0C6JWK8WX,dressers,material,"{""top"": ""Waterproof wooden top"", ""general"": ""Waterproof Top, Metal, Non-woven Fabric""}",known,development
+B0B6YSNBQ6,dressers,price,109.9,known,development
+B0B6YSNBQ6,dressers,width_in,,ambiguous,development
+B0B6YSNBQ6,dressers,depth_in,11.9,known,development
+B0B6YSNBQ6,dressers,height_in,,ambiguous,development
+B0B6YSNBQ6,dressers,material,"{""top"": ""Wood"", ""frame"": ""Metal"", ""general"": ""Wood, Non-Woven Fabric, Metal""}",known,development
+B07359V73T,dressers,price,875.0,known,development
+B07359V73T,dressers,width_in,65,known,development
+B07359V73T,dressers,depth_in,19,known,development
+B07359V73T,dressers,height_in,39,known,development
+B07359V73T,dressers,material,"{""general"": ""Veneers, wood, engineered wood""}",known,development
+B09TH6Q63T,dressers,price,129.99,known,development
+B09TH6Q63T,dressers,width_in,46.7,known,development
+B09TH6Q63T,dressers,depth_in,15.7,known,development
+B09TH6Q63T,dressers,height_in,31.4,known,development
+B09TH6Q63T,dressers,material,"{""top"": ""P2 particle board"", ""frame"": ""Metal"", ""general"": ""Engineered Wood""}",known,development
+B0BB6H4M7Y,dressers,price,259.99,known,development
+B0BB6H4M7Y,dressers,width_in,32,known,development
+B0BB6H4M7Y,dressers,depth_in,16,known,development
+B0BB6H4M7Y,dressers,height_in,47,known,development
+B0BB6H4M7Y,dressers,material,"{""general"": ""Engineered wood""}",known,development
+B0BJ1G8QS2,dressers,price,139.99,known,evaluation
+B0BJ1G8QS2,dressers,width_in,,ambiguous,evaluation
+B0BJ1G8QS2,dressers,depth_in,,ambiguous,evaluation
+B0BJ1G8QS2,dressers,height_in,31.5,known,evaluation
+B0BJ1G8QS2,dressers,material,"{""frame"": ""MDF"", ""general"": ""Wood""}",known,evaluation
+B074KPL6H6,dressers,price,520.21,known,evaluation
+B074KPL6H6,dressers,width_in,,ambiguous,evaluation
+B074KPL6H6,dressers,depth_in,14,known,evaluation
+B074KPL6H6,dressers,height_in,34,known,evaluation
+B074KPL6H6,dressers,material,"{""top"": ""MDF"", ""general"": ""MDF top, wood""}",known,evaluation
+B07XKCVBQD,dressers,price,180.0,known,evaluation
+B07XKCVBQD,dressers,width_in,,ambiguous,evaluation
+B07XKCVBQD,dressers,depth_in,15.8,known,evaluation
+B07XKCVBQD,dressers,height_in,29.8,known,evaluation
+B07XKCVBQD,dressers,material,"{""general"": ""Engineered wood""}",known,evaluation
+B074JJP3WN,dressers,price,737.99,known,evaluation
+B074JJP3WN,dressers,width_in,,ambiguous,evaluation
+B074JJP3WN,dressers,depth_in,,ambiguous,evaluation
+B074JJP3WN,dressers,height_in,,ambiguous,evaluation
+B074JJP3WN,dressers,material,"{""general"": ""Alloy Steel""}",known,evaluation
+B0B5SBQY59,dressers,price,86.99,known,evaluation
+B0B5SBQY59,dressers,width_in,31.5,known,evaluation
+B0B5SBQY59,dressers,depth_in,11.75,known,evaluation
+B0B5SBQY59,dressers,height_in,32.12,known,evaluation
+B0B5SBQY59,dressers,material,"{""top"": ""Wood"", ""frame"": ""Steel"", ""general"": ""Wood, Alloy Steel""}",known,evaluation
+B0BW92NGPZ,dressers,price,41.97,known,evaluation
+B0BW92NGPZ,dressers,width_in,17.72,known,evaluation
+B0BW92NGPZ,dressers,depth_in,11.81,known,evaluation
+B0BW92NGPZ,dressers,height_in,37.4,known,evaluation
+B0BW92NGPZ,dressers,material,"{""top"": ""Wood"", ""frame"": ""Steel"", ""base"": ""Plastic feet"", ""general"": ""Wood, Iron, Plastic, Metal, Steel, Fabric, MDF""}",known,evaluation
+B09JKYHWXM,dressers,price,405.71,known,evaluation
+B09JKYHWXM,dressers,width_in,58.25,known,evaluation
+B09JKYHWXM,dressers,depth_in,15.75,known,evaluation
+B09JKYHWXM,dressers,height_in,33.25,known,evaluation
+B09JKYHWXM,dressers,material,"{""general"": ""Wood""}",known,evaluation
+B09KMV7TCD,dressers,price,45.99,known,evaluation
+B09KMV7TCD,dressers,width_in,17.5,known,evaluation
+B09KMV7TCD,dressers,depth_in,12,known,evaluation
+B09KMV7TCD,dressers,height_in,39,known,evaluation
+B09KMV7TCD,dressers,material,"{""top"": ""MDF"", ""frame"": ""Steel"", ""general"": ""Steel, MDF, Fabric""}",known,evaluation
+B07577SJFD,dressers,price,231.79,known,evaluation
+B07577SJFD,dressers,width_in,56.02,known,evaluation
+B07577SJFD,dressers,depth_in,15.75,known,evaluation
+B07577SJFD,dressers,height_in,36.77,known,evaluation
+B07577SJFD,dressers,material,"{""general"": ""Particle board/MDF with PU paper""}",known,evaluation
+B0815SJ15G,dressers,price,357.75,known,evaluation
+B0815SJ15G,dressers,width_in,59.33,known,evaluation
+B0815SJ15G,dressers,depth_in,15.67,known,evaluation
+B0815SJ15G,dressers,height_in,35,known,evaluation
+B0815SJ15G,dressers,material,"{""general"": ""Engineered wood (particleboard and MDF)""}",known,evaluation
+B09LDDPTW2,nightstands,price,101.83,known,development
+B09LDDPTW2,nightstands,width_in,14.2,known,development
+B09LDDPTW2,nightstands,depth_in,11.8,known,development
+B09LDDPTW2,nightstands,height_in,19.7,known,development
+B09LDDPTW2,nightstands,material,"{""top"": ""Wood"", ""frame"": ""Wood"", ""general"": ""Paulownia wood""}",known,development
+B08FKTBDBW,nightstands,price,298.93,known,development
+B08FKTBDBW,nightstands,width_in,24,known,development
+B08FKTBDBW,nightstands,depth_in,16,known,development
+B08FKTBDBW,nightstands,height_in,18,known,development
+B08FKTBDBW,nightstands,material,"{""general"": ""Engineered Wood, Wood; solid walnut rubberwood and veneer""}",known,development
+B072BFRFBS,nightstands,price,361.0,known,development
+B072BFRFBS,nightstands,width_in,18,known,development
+B072BFRFBS,nightstands,depth_in,24,known,development
+B072BFRFBS,nightstands,height_in,24,known,development
+B072BFRFBS,nightstands,material,"{""top"": ""Acrylic"", ""frame"": ""Engineered Wood"", ""base"": ""Lucite legs"", ""general"": ""MDF, Lucite acrylic glass""}",known,development
+B09KCF26YV,nightstands,price,46.99,known,development
+B09KCF26YV,nightstands,width_in,17.72,known,development
+B09KCF26YV,nightstands,depth_in,15.75,known,development
+B09KCF26YV,nightstands,height_in,23.62,known,development
+B09KCF26YV,nightstands,material,"{""top"": ""Particle board"", ""general"": ""Particle boards""}",known,development
+B0C64XH2R7,nightstands,price,129.99,known,development
+B0C64XH2R7,nightstands,width_in,17.1,known,development
+B0C64XH2R7,nightstands,depth_in,14.1,known,development
+B0C64XH2R7,nightstands,height_in,26.2,known,development
+B0C64XH2R7,nightstands,material,"{""top"": ""Engineered wood; wood veneer"", ""frame"": ""Solid wood""}",known,development
+B096GFJV9B,nightstands,price,185.33,known,development
+B096GFJV9B,nightstands,width_in,24.02,known,development
+B096GFJV9B,nightstands,depth_in,14.96,known,development
+B096GFJV9B,nightstands,height_in,26.97,known,development
+B096GFJV9B,nightstands,material,"{""frame"": ""Wood"", ""general"": ""Solid wood""}",known,development
+B08F7MPGY3,nightstands,price,146.99,known,development
+B08F7MPGY3,nightstands,width_in,28,known,development
+B08F7MPGY3,nightstands,depth_in,17,known,development
+B08F7MPGY3,nightstands,height_in,28.1,known,development
+B08F7MPGY3,nightstands,material,"{""base"": ""Solid pine wood legs"", ""general"": ""Solid and manufactured wood, pine""}",known,development
+B0B5QH6ZNX,nightstands,price,187.9,known,development
+B0B5QH6ZNX,nightstands,width_in,,ambiguous,development
+B0B5QH6ZNX,nightstands,depth_in,,ambiguous,development
+B0B5QH6ZNX,nightstands,height_in,23,known,development
+B0B5QH6ZNX,nightstands,material,"{""top"": ""Pine Wood"", ""frame"": ""Wood"", ""general"": ""Pine""}",known,development
+B0CCNSJ4CN,nightstands,price,129.99,known,development
+B0CCNSJ4CN,nightstands,width_in,15,known,development
+B0CCNSJ4CN,nightstands,depth_in,,ambiguous,development
+B0CCNSJ4CN,nightstands,height_in,23.4,known,development
+B0CCNSJ4CN,nightstands,material,"{""top"": ""Leather"", ""frame"": ""Metal""}",known,development
+B07YSNBR43,nightstands,price,432.43,known,development
+B07YSNBR43,nightstands,width_in,,ambiguous,development
+B07YSNBR43,nightstands,depth_in,,ambiguous,development
+B07YSNBR43,nightstands,height_in,29.63,known,development
+B07YSNBR43,nightstands,material,"{""top"": ""Veneer"", ""frame"": ""Wood"", ""general"": ""Solid wood with wood veneer""}",known,development
+B09RVV8T22,nightstands,price,232.15,known,evaluation
+B09RVV8T22,nightstands,width_in,,ambiguous,evaluation
+B09RVV8T22,nightstands,depth_in,,ambiguous,evaluation
+B09RVV8T22,nightstands,height_in,,ambiguous,evaluation
+B09RVV8T22,nightstands,material,"{""top"": ""Wood"", ""frame"": ""Wood""}",known,evaluation
+B09XM3B111,nightstands,price,51.99,known,evaluation
+B09XM3B111,nightstands,width_in,16,known,evaluation
+B09XM3B111,nightstands,depth_in,16,known,evaluation
+B09XM3B111,nightstands,height_in,18,known,evaluation
+B09XM3B111,nightstands,material,"{""top"": ""Wood"", ""frame"": ""Wood"", ""general"": ""Paulownia wood""}",known,evaluation
+B06XKGF41S,nightstands,price,128.99,known,evaluation
+B06XKGF41S,nightstands,width_in,22.25,known,evaluation
+B06XKGF41S,nightstands,depth_in,16.75,known,evaluation
+B06XKGF41S,nightstands,height_in,25.5,known,evaluation
+B06XKGF41S,nightstands,material,"{""top"": ""Solid + Manufactured Wood"", ""frame"": ""Solid + Manufactured Wood"", ""general"": ""Wood and engineered wood""}",known,evaluation
+B0BH8CVMN1,nightstands,price,87.8,known,evaluation
+B0BH8CVMN1,nightstands,width_in,18,known,evaluation
+B0BH8CVMN1,nightstands,depth_in,15,known,evaluation
+B0BH8CVMN1,nightstands,height_in,27,known,evaluation
+B0BH8CVMN1,nightstands,material,"{""top"": ""Engineered Wood"", ""general"": ""Metal frame, engineered wood""}",known,evaluation
+B0BY2KZ61D,nightstands,price,119.99,known,evaluation
+B0BY2KZ61D,nightstands,width_in,19.2,known,evaluation
+B0BY2KZ61D,nightstands,depth_in,15.7,known,evaluation
+B0BY2KZ61D,nightstands,height_in,,ambiguous,evaluation
+B0BY2KZ61D,nightstands,material,"{""top"": ""Wood"", ""frame"": ""Wood""}",known,evaluation
+B0BNDDP8CF,nightstands,price,69.99,known,evaluation
+B0BNDDP8CF,nightstands,width_in,15.75,known,evaluation
+B0BNDDP8CF,nightstands,depth_in,15.55,known,evaluation
+B0BNDDP8CF,nightstands,height_in,21.65,known,evaluation
+B0BNDDP8CF,nightstands,material,"{""top"": ""MDF, rattan"", ""frame"": ""Engineered Wood"", ""base"": ""Solid wood legs"", ""general"": ""P2 MDF, solid wood legs""}",known,evaluation
+B0B38BRKQJ,nightstands,price,99.98,known,evaluation
+B0B38BRKQJ,nightstands,width_in,18,known,evaluation
+B0B38BRKQJ,nightstands,depth_in,18,known,evaluation
+B0B38BRKQJ,nightstands,height_in,24,known,evaluation
+B0B38BRKQJ,nightstands,material,"{""top"": ""Engineered Wood"", ""frame"": ""Engineered Wood"", ""general"": ""MDF""}",known,evaluation
+B08K45WHK2,nightstands,price,107.59,known,evaluation
+B08K45WHK2,nightstands,width_in,17.7,known,evaluation
+B08K45WHK2,nightstands,depth_in,15,known,evaluation
+B08K45WHK2,nightstands,height_in,22,known,evaluation
+B08K45WHK2,nightstands,material,"{""top"": ""Engineered Wood"", ""frame"": ""Engineered Wood"", ""general"": ""MDF""}",known,evaluation
+B0B4T4GDQP,nightstands,price,309.99,known,evaluation
+B0B4T4GDQP,nightstands,width_in,25.25,known,evaluation
+B0B4T4GDQP,nightstands,depth_in,18,known,evaluation
+B0B4T4GDQP,nightstands,height_in,25.75,known,evaluation
+B0B4T4GDQP,nightstands,material,"{""frame"": ""Metal"", ""base"": ""Gold metal legs""}",known,evaluation
+B0721Z4WCM,nightstands,price,219.23,known,evaluation
+B0721Z4WCM,nightstands,width_in,26.4,known,evaluation
+B0721Z4WCM,nightstands,depth_in,19.9,known,evaluation
+B0721Z4WCM,nightstands,height_in,,ambiguous,evaluation
+B0721Z4WCM,nightstands,material,"{""top"": ""Wood"", ""frame"": ""Wood"", ""general"": ""Oak solid wood and wood veneers""}",known,evaluation
