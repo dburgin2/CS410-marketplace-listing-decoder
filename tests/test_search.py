@@ -1,5 +1,6 @@
 import csv
 import json
+import math
 from pathlib import Path
 import subprocess
 import sys
@@ -27,6 +28,13 @@ class AttributeTests(unittest.TestCase):
         self.assertTrue(attrs["solid_top"])
         self.assertIn("120 cm", evidence["width"])
         self.assertEqual(inches("254", "mm"), 10)
+
+    def test_deeper_than_wide_desk_is_unknown_but_chair_is_not(self):
+        attrs, evidence = extract_attributes(listing("a", dimensions='55"D x 24"W x 30"H'))
+        self.assertEqual((attrs["width"], attrs["depth"], attrs["height"]), (None, None, 30))
+        self.assertIn("swapped", evidence["width"])
+        chair = extract_attributes(listing("b", dimensions='26"D x 24"W x 40"H', category="chairs"))[0]
+        self.assertEqual((chair["width"], chair["depth"]), (24, 26))
 
     def test_raw_web_text_needs_no_csv_columns(self):
         row = {"title": "Office desk", "description": "Price: $149; 48 inches wide; depth: 60 cm; height: 75 cm; solid wood top; metal frame; Condition: used."}
@@ -119,6 +127,32 @@ class SearchTests(unittest.TestCase):
         self.assertFalse(BM25([]).scores("desk"))
         self.assertFalse(BM25([""]).scores("desk"))
 
+    def test_query_likelihood_matches_dirichlet_formula(self):
+        index = BM25(["desk desk", "desk", "chair"])
+        scores = index.lm_scores("desk", mu=1)
+        # log p(q|d) with Dirichlet smoothing, minus the document-independent log p(desk|C)
+        self.assertAlmostEqual(scores[0], math.log((2 + 0.75) / (2 + 1)) - math.log(0.75))
+        self.assertAlmostEqual(scores[1], math.log((1 + 0.75) / (1 + 1)) - math.log(0.75))
+        self.assertGreater(scores[0], scores[1])
+        self.assertNotIn(2, scores)
+        self.assertFalse(BM25([]).lm_scores("desk"))
+
+    def test_rocchio_feedback_adds_terms_from_top_documents(self):
+        index = BM25(["wood desk oak", "wood desk oak", "oak chair", "metal shelf"])
+        self.assertNotIn(2, index.scores("wood desk"))
+        expanded = index.rocchio_scores("wood desk")
+        self.assertIn(2, expanded)
+        self.assertNotIn(3, expanded)
+        self.assertGreater(expanded[0], expanded[2])
+
+    def test_every_ranker_runs_and_unknown_ranker_is_rejected(self):
+        engine = SearchEngine([listing("a"), listing("b", title="Metal desk")])
+        for ranker in ("bm25", "lm", "rocchio"):
+            result = engine.search("wood desk under $100", ranker=ranker)
+            self.assertEqual((result["ranker"], result["results"][0]["parent_asin"]), (ranker, "a"))
+        with self.assertRaises(ValueError):
+            engine.search("desk", ranker="tfidf")
+
     def test_known_mismatches_removed_unknowns_retained_and_ranked_last(self):
         rows = [listing("good"), listing("wide", dimensions='24"D x 60"W x 30"H'),
                 listing("boundary", price="100"), listing("unknown", dimensions="", title="desk " * 10),
@@ -156,6 +190,11 @@ class SearchTests(unittest.TestCase):
         self.assertEqual(result["total_matches"], 2)
         self.assertEqual(result["results"][0]["status"], "confirmed")
         self.assertEqual(result["results"][1]["status"], "needs_review")
+
+    def test_query_without_conditions_is_not_called_confirmed(self):
+        result = SearchEngine([listing("a")]).search("cheap modern desk")
+        self.assertEqual(result["results"][0]["status"], "category_only")
+        self.assertEqual(parse_query("sofa with fabric upholstery")["warnings"], [])
 
     def test_unknown_category_is_not_claimed_as_confirmed(self):
         row = {"url": "https://example.com/a", "title": "Home workstation", "description": "Useful as a desk. Price: $99."}
