@@ -122,7 +122,27 @@ Each line needs a `title` and a unique `url` (or `parent_asin`). `description` a
 `features` are plain text. `price`, `category` and `details` are optional; a missing
 category is guessed from the title. The example URLs are made up.
 
-## 3. Writing queries
+## 3. Web interface
+
+```sh
+python app.py
+```
+
+Open http://127.0.0.1:8000. The program loads the bundled listings once and answers
+from that copy. The first start takes a few seconds.
+
+Type a query and press Search. Requirement checks is the default: listings that break
+a requirement are removed, and listings that leave a fact unstated stay up for review.
+Keyword only (bm25) is the baseline and does not apply those checks. The ranker
+dropdown chooses BM25, query likelihood, or Rocchio feedback. After a search, the box
+and both dropdowns still show what you submitted.
+
+The page lists the parsed conditions, preferences, warnings, and how many listings
+matched. Each result shows the title, price, width, depth and height, materials, and
+the field or sentence behind every check. A query the parser rejects is shown as a
+message on the page. The links under the box run the example queries.
+
+## 4. Writing queries
 
 Every query needs **one** furniture type: desk, table, chair, sofa (couch, loveseat),
 dresser or nightstand (bedside table).
@@ -155,7 +175,7 @@ Common messages:
 | `cheap furniture` | `Specify one category: desk, table, chair, sofa, dresser or nightstand.` | Name the type: `cheap desk` |
 | `red desk under $100` | `Warning: Keyword-only terms, not verified as constraints: red` | Not an error: `red` is used for ranking but not checked |
 
-## 4. Options
+## 5. Options
 
 | Option | Meaning |
 | --- | --- |
@@ -166,7 +186,7 @@ Common messages:
 | `--ranker bm25\|lm\|rocchio` | Text ranking model: BM25 (default), query likelihood, or BM25 with Rocchio feedback. See [IMPLEMENTATION.md](docs/IMPLEMENTATION.md#5-text-ranking-searchpy) |
 | `--split development\|evaluation` | Search only one benchmark split's 60 listings (used for evaluation) |
 
-## 5. Evaluation
+## 6. Evaluation
 
 ```sh
 python evaluate.py --split evaluation
@@ -175,7 +195,7 @@ python -m unittest discover -s tests
 
 `evaluate.py` compares the baseline with the full system on a benchmark of 40 queries
 and 120 manually annotated listings. It prints a retrieval table and per-field
-extraction accuracy. The tests (31) should end with `OK`.
+extraction accuracy. The tests (37) should end with `OK`.
 
 Result on the evaluation split (25 queries, 60 listings), measured once after all tuning
 on the development split:
@@ -192,7 +212,7 @@ and the extraction table are in [IMPLEMENTATION.md](docs/IMPLEMENTATION.md#10-re
 The benchmark files and annotation rules are in [data/README.md](data/README.md) and
 [data/LABELING.md](data/LABELING.md).
 
-## 6. Limits
+## 7. Limits
 
 - English listings and US dollars only.
 - Sizes are read only when the axis is labeled (`47"W`, `30 inches deep`).
