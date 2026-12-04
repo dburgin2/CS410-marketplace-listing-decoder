@@ -335,7 +335,7 @@ unclear or silent. They are not scored as right or wrong.
 
 ## 11. Tests
 
-`python -m unittest discover -s tests` runs 37 tests:
+`python -m unittest discover -s tests` runs 38 tests:
 
 - **Extraction**: unit conversion, labeled axes, package and seat sizes ignored,
   conflicting values, swapped desk axes (but not chair axes), negated material sentences.

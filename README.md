@@ -195,7 +195,7 @@ python -m unittest discover -s tests
 
 `evaluate.py` compares the baseline with the full system on a benchmark of 40 queries
 and 120 manually annotated listings. It prints a retrieval table and per-field
-extraction accuracy. The tests (37) should end with `OK`.
+extraction accuracy. The tests (38) should end with `OK`.
 
 Result on the evaluation split (25 queries, 60 listings), measured once after all tuning
 on the development split:
