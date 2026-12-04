@@ -55,6 +55,7 @@ definition of every field (for example, what counts as "engineered wood" or a "m
 
 | File | Role |
 | --- | --- |
+| `app.py` | Local web page: one `SearchEngine`, search form, results and parser errors |
 | `search.py` | Inverted index and the three rankers (`BM25` class), `SearchEngine`, command-line interface |
 | `query.py` | `parse_query`: query grammar, unit conversion, error messages; `infer_category` |
 | `attributes.py` | `extract_attributes`: price, dimensions, materials, types and condition with evidence |
@@ -63,7 +64,7 @@ definition of every field (for example, what counts as "engineered wood" or a "m
 | `data/make_label_sheet.py` | Creates the blank annotation sheet; `read_rows` CSV reader used everywhere |
 | `data/make_labels.py` | Field definitions (`facts`), requirement checking (`check`), the 0-3 grading rubric |
 | `data/LABELING.md` | Annotation rules and the development/evaluation split policy |
-| `tests/` | Unit tests for parsing, extraction, ranking, search behavior, labels and metrics |
+| `tests/` | Unit tests for parsing, extraction, ranking, search behavior, the web page, labels and metrics |
 
 ## 4. Query parsing (`query.py`)
 
@@ -334,7 +335,7 @@ unclear or silent. They are not scored as right or wrong.
 
 ## 11. Tests
 
-`python -m unittest discover -s tests` runs 31 tests:
+`python -m unittest discover -s tests` runs 37 tests:
 
 - **Extraction**: unit conversion, labeled axes, package and seat sizes ignored,
   conflicting values, swapped desk axes (but not chair axes), negated material sentences.
@@ -345,6 +346,8 @@ unclear or silent. They are not scored as right or wrong.
 - **Search behavior**: violations removed, unknowns kept and ranked last, preferences
   reorder without filtering, row order does not change results, `category_only` status,
   invalid input, JSON output from the CLI.
+- **Web page**: the form, result facts and evidence, mode and ranker choices, parser
+  errors, example links, and escaped titles. The page tests use the example listings.
 - **Labels**: existing annotations are never overwritten; the generated labels cover the 120 benchmark items with the documented splits.
 - **Metrics**: P@5, Viol@5 and nDCG@10 on hand-computed cases.
 
