@@ -1,7 +1,6 @@
-"""Local web page for the furniture search. The standard library is enough."""
+"""Local web page for the furniture search."""
 
 import html
-import json
 from http.server import BaseHTTPRequestHandler, HTTPServer
 from pathlib import Path
 from urllib.parse import parse_qs, urlencode, urlparse
@@ -22,6 +21,19 @@ EXAMPLES = (
     "desk at least 55 inches wide and 25 inches deep",
 )
 STATUSES = {"confirmed", "needs_review", "category_only", "not_checked"}
+OP_WORDS = {"lt": "under", "le": "at most", "gt": "over", "ge": "at least", "eq": "is"}
+FIELD_NAMES = {
+    "price": "price", "width": "width", "depth": "depth", "height": "height",
+    "base_metal": "metal base", "solid_top": "solid wood top", "top_glass": "glass top",
+    "top_wood": "wood top", "top_engineered": "engineered wood top", "general_engineered": "engineered wood",
+    "frame_wood": "wood frame", "frame_metal": "metal frame", "fabric": "fabric upholstery",
+    "reclining": "reclining", "loveseat": "loveseat", "office_chair": "office chair",
+    "dining_chair": "dining chair", "table_type": "table type", "condition": "condition",
+    "category": "category",
+}
+MATERIAL_LABELS = (("top_material", "Top"), ("frame_material", "Frame"), ("base_material", "Base"),
+                   ("upholstery_material", "Upholstery"), ("general_material", "Material"))
+SIZES = ("width", "depth", "height")
 
 STYLE = """
 body { margin: 2rem auto; max-width: 46rem; padding: 0 1rem;
@@ -39,9 +51,13 @@ button { background: #1c1917; color: #fafaf9; border: 0; cursor: pointer; }
 .error { background: #fef2f2; color: #991b1b; padding: 0.65rem 0.8rem; margin: 0.5rem 0 1rem; }
 .summary { margin: 1rem 0; }
 .summary p { margin: 0.25rem 0; }
+.count { font: 600 1.25rem/1.3 ui-sans-serif, system-ui, sans-serif; margin: 0.8rem 0 0.4rem; }
+.legend { font-size: 0.92rem; color: #44403c; }
 .result { border-top: 1px solid #e7e5e4; padding: 0.9rem 0; }
 .result h2 { font-size: 1.1rem; font-weight: 600; margin: 0 0 0.35rem; }
 .result p { margin: 0.15rem 0; }
+.why { margin-top: 0.45rem; }
+.why h3 { font: 600 0.85rem/1.2 ui-sans-serif, system-ui, sans-serif; margin: 0.4rem 0 0.15rem; }
 .badge { font: 600 0.75rem/1 ui-sans-serif, system-ui, sans-serif;
          padding: 0.15rem 0.45rem; border-radius: 999px; vertical-align: 0.15rem; }
 .badge.confirmed { background: #dcfce7; color: #166534; }
@@ -58,6 +74,65 @@ def load_engine(path=None):
 
 def _text(value):
     return html.escape(str(value), quote=False)
+
+
+def _field_name(field):
+    return FIELD_NAMES.get(field, field.replace("_", " "))
+
+
+def _money(value, cents=False):
+    if value is None:
+        return "?"
+    number = float(value)
+    if cents or not number.is_integer():
+        return f"${number:.2f}"
+    return f"${int(number)}"
+
+
+def _number(value):
+    if value is None:
+        return "?"
+    number = float(value)
+    if number.is_integer():
+        return str(int(number))
+    return f"{number:.2f}".rstrip("0").rstrip(".")
+
+
+def _phrase(condition):
+    field, op, value = condition["field"], condition["operator"], condition["value"]
+    name = _field_name(field)
+    if isinstance(value, bool):
+        return name if value else "not " + name
+    if field == "table_type" and op == "eq":
+        return f"{value} table"
+    if field == "condition" and op == "eq":
+        return str(value)
+    if op == "between":
+        if field == "price":
+            return f"{name} between {_money(value[0])} and {_money(value[1])}"
+        if field in SIZES:
+            return f"{name} between {_number(value[0])} and {_number(value[1])} in"
+        return f"{name} between {value[0]} and {value[1]}"
+    if field == "price":
+        shown = _money(value)
+    elif field in SIZES:
+        shown = f"{_number(value)} in"
+    else:
+        shown = value
+    if op == "eq":
+        return f"{name} is {shown}"
+    return f"{name} {OP_WORDS[op]} {shown}"
+
+
+def _phrases(conditions):
+    return ", ".join(_phrase(condition) for condition in conditions) if conditions else "none"
+
+
+def _clip(text, limit=200):
+    text = str(text)
+    if len(text) <= limit:
+        return text
+    return text[:limit].rstrip() + "..."
 
 
 def _select(name, choices, current):
@@ -83,33 +158,54 @@ def _summary(result):
     parsed = result["parsed"]
     if parsed:
         lines.extend(f"<p>Warning: {_text(warning)}</p>" for warning in parsed["warnings"])
-        lines.append(f"<p>Parsed conditions: {_text(json.dumps(parsed['hard_constraints']))}</p>")
-        lines.append(f"<p>Preferences: {_text(json.dumps(parsed['preferences']))}</p>")
-    lines.append(f"<p>{result['total_matches']} matches from {result['candidate_count']} candidate listings</p>")
+        lines.append(f"<p>Requirements: {_text(_phrases(parsed['hard_constraints']))}</p>")
+        lines.append(f"<p>Preferences: {_text(_phrases(parsed['preferences']))}</p>")
+    count = f"{result['total_matches']} matches from {result['candidate_count']} candidate listings"
+    lines.append(f'<p class="count">{count}</p>')
+    lines.append(
+        '<p class="legend"><span class="badge confirmed">confirmed</span> every requirement was found and met. '
+        '<span class="badge needs_review">needs_review</span> nothing is broken, but a fact was not stated.</p>'
+    )
     return '<section class="summary">' + "".join(lines) + "</section>"
 
 
-def _result(row, parsed):
+def _materials(attrs):
+    parts = [f"{label}: {attrs['materials'][key]}" for key, label in MATERIAL_LABELS if attrs["materials"].get(key)]
+    return " · ".join(parts)
+
+
+def _why(row, parsed):
+    fields = sorted({c["field"] for c in parsed["hard_constraints"] + parsed["preferences"]})
+    if not fields:
+        return ""
+    lines = ['<section class="why"><h3>Why it matched</h3>']
+    for field in fields:
+        evidence = _clip(row["evidence"].get(field, "No explicit evidence found"))
+        lines.append(f"<p><strong>{_text(_field_name(field).capitalize())}</strong> {_text(evidence)}</p>")
+    lines.append("</section>")
+    return "".join(lines)
+
+
+def _result(rank, row, parsed):
     attrs = row["attributes"]
     status = row["status"]
     kind = status if status in STATUSES else "not_checked"
+    size = " x ".join(_number(attrs[axis]) for axis in SIZES)
     parts = [
-        f'<article class="result"><h2>{_text(row["title"])} '
+        f'<article class="result"><h2>{rank}. {_text(row["title"])} '
         f'<span class="badge {kind}">{_text(status)}</span></h2>',
-        f"<p>Price: {_text(attrs['price'])}; W/D/H (in): "
-        f"{_text(attrs['width'])}/{_text(attrs['depth'])}/{_text(attrs['height'])}</p>",
-        f"<p>Materials: {_text(json.dumps(attrs['materials'], ensure_ascii=True))}</p>",
+        f"<p>Price: {_text(_money(attrs['price'], cents=True))}; {_text(size)} in (W x D x H)</p>",
     ]
+    materials = _materials(attrs)
+    if materials:
+        parts.append(f"<p>{_text(materials)}</p>")
     if row["unconfirmed"]:
-        parts.append(f"<p>Needs review: {_text(', '.join(row['unconfirmed']))}</p>")
+        parts.append(f"<p>Needs review: {_text(', '.join(_field_name(field) for field in row['unconfirmed']))}</p>")
     unmet = row["unmet_preferences"] + row["unconfirmed_preferences"]
     if unmet:
-        parts.append(f"<p>Preferences not confirmed: {_text(', '.join(unmet))}</p>")
+        parts.append(f"<p>Preferences not confirmed: {_text(', '.join(_field_name(field) for field in unmet))}</p>")
     if parsed:
-        fields = {c["field"] for c in parsed["hard_constraints"] + parsed["preferences"]}
-        for field in sorted(fields):
-            evidence = row["evidence"].get(field, "No explicit evidence found")
-            parts.append(f"<p>{_text(field)}: {_text(evidence)}</p>")
+        parts.append(_why(row, parsed))
     parts.append("</article>")
     return "".join(parts)
 
@@ -120,7 +216,7 @@ def render_page(query="", mode="rules", ranker="bm25", result=None, error=None):
     results = ""
     if result and result["results"]:
         parsed = result["parsed"]
-        results = "".join(_result(row, parsed) for row in result["results"])
+        results = "".join(_result(rank, row, parsed) for rank, row in enumerate(result["results"], 1))
     query_value = html.escape(query, quote=True)
     return f"""<!DOCTYPE html>
 <html lang="en">

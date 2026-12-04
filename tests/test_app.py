@@ -53,11 +53,17 @@ class AppTests(unittest.TestCase):
         query = quote("desk under $200 and less than 48 inches wide with a solid wood top")
         page = self.fetch("/?q=" + query)
         self.assertIn("Compact writing desk", page)
-        self.assertIn("149.99", page)
+        self.assertIn("$149.99", page)
         self.assertIn('class="badge confirmed"', page)
         self.assertIn("2 matches from 3 candidate listings", page)
-        self.assertIn("solid_top:", page)
+        self.assertIn("Why it matched", page)
+        self.assertIn("Solid wood top", page)
         self.assertIn("Needs review:", page)
+
+    def test_requirements_are_readable(self):
+        query = quote("desk under $200 and less than 48 inches wide with a solid wood top")
+        page = self.fetch("/?q=" + query)
+        self.assertIn("Requirements: price under $200, width under 48 in, solid wood top", page)
 
     def test_mode_and_ranker_stay_selected(self):
         page = self.fetch("/?q=" + quote("desk under $100") + "&mode=bm25&ranker=lm")
