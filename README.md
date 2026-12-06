@@ -15,6 +15,7 @@ confirmed matches and marked for review.
 ```
 
 How it works inside: [docs/IMPLEMENTATION.md](docs/IMPLEMENTATION.md).
+A short copy-and-paste tour: [docs/TUTORIAL.md](docs/TUTORIAL.md).
 
 ## 1. Install
 
